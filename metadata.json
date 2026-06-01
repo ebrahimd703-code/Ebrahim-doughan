@@ -1,0 +1,7 @@
+{
+  "name": "دروب | Droob",
+  "description": "تطبيق دروب لتوصيل الطلبات والتتبع الفوري وحلول الدفع الذكية تواصل مباشر مع السائق بنظام التموضع الجغرافي",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+Apk
